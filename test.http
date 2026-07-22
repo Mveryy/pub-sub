@@ -1,0 +1,10 @@
+### Health check do publisher
+GET http://localhost:3000/health
+
+### Publicar uma mensagem
+POST http://localhost:3000/publish
+Content-Type: application/json
+
+{
+  "message": "Hello, World!"
+}

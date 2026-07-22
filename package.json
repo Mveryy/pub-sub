@@ -1,0 +1,24 @@
+{
+  "name": "pub-sub",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx --env-file .env publisher.ts",
+    "dev:publisher": "tsx --env-file .env publisher.ts",
+    "dev:consumer-a": "tsx --env-file .env consumer-a.ts",
+    "dev:consumer-b": "tsx --env-file .env consumer-b.ts",
+    "dev:burst": "tsx --env-file .env burst.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "amqplib": "^2.0.1",
+    "express": "^5.2.1",
+    "tsx": "^4.23.1"
+  }
+}
